@@ -274,6 +274,7 @@ nav .tombol {
   border-radius: 12px;
   display: flex;
   justify-content: center;
+  align-items: center;
   flex-direction: column;
   gap: 10px;
   flex-grow: 1;
@@ -281,16 +282,146 @@ nav .tombol {
   flex: 0 0 calc(25% - 12px);
 }
 
-.card img {
-  border-radius: 12px;
+.about-cards .card img {
+  width: 200px;
   /* unutk menghilangkan bg pada img */
   mix-blend-mode: multiply;
 }
-.card h3 {
+.about-cards .card h3 {
   font-size: 23px;
   color: var(--hitam);
 }
+.about-cards .card p {
+  padding: 12px;
+  font-size: 14px;
+  color: var(--hitam);
+}
 /* about  end */
+
+/* testimoni */
+.testi {
+  padding: 20px 4%;
+  margin-top: 30px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  margin-bottom: 50px;
+}
+.testi .testi-judul {
+  display: flex;
+  justify-content: center;
+}
+.testi .testi-cards {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.testi .testi-cards .card {
+  width: 200px;
+  padding: 20px;
+  background-color: #f0f0f0;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+  /* Tampilan default (Desktop: 4 item sejajar dalam 1 baris) */
+  flex: 0 0 calc(25% - 12px);
+}
+.testi .testi-cards .card .card-gambar {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+}
+.testi .testi-cards .card .card-gambar span {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--hitam);
+}
+.testi .testi-cards .card .card-gambar img {
+  width: 60px;
+  height: 60px;
+  border-radius: 90%;
+  object-fit: cover;
+}
+/* testimoni end */
+
+/* footer */
+footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  background-color: var(--secondary);
+}
+footer .bagian1 {
+  width: 100%;
+  display: flex;
+  gap: 50px;
+  padding: 12px 2%;
+  margin-top: 30px;
+  justify-content: space-around;
+}
+.bagian1 .bag1 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.bag1 .lokasi {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.bag1 .lokasi i {
+  display: flex;
+  gap: 15px;
+}
+.bag1 .sosmed {
+  font-size: 20px;
+}
+/* bag2 */
+.bag2,
+.bag3 {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.bag4 {
+  background: #329404;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  padding: 12px;
+  align-items: center;
+}
+.bag4 i {
+  background-color: #fff;
+  padding: 12px;
+  border-radius: 12px;
+  color: #329404;
+}
+.bagian2 {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  border-top: 1px solid var(--primary);
+}
+
+/* footer end */
 
 /* RESPONSIVE HP, TABLET */
 /* 1.TABLET */
@@ -333,6 +464,27 @@ nav .tombol {
   .about-cards .card {
     /* 50% dikurangi setengah dari nilai gap (16px / 2 = 8px) */
     flex: 0 0 calc(50% - 8px);
+  }
+  /* testimoni */
+  .testi .testi-cards .card {
+    width: 200px;
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    flex-wrap: wrap;
+    flex-grow: 1;
+    /* Tampilan default (Desktop: 4 item sejajar dalam 1 baris) */
+    flex: 0 0 calc(50% - 12px);
+  }
+  /* footer */
+  .bagian1 .bag1 {
+    width: 300px;
+    font-size: 12px;
   }
 }
 
@@ -415,12 +567,50 @@ nav .tombol {
     cursor: pointer;
   }
   /* about */
-  .card h3 {
+  .about-cards .card h3 {
     font-size: 16px;
     color: var(--hitam);
   }
-  .card p {
+  .about-cards .card p {
     font-size: 10px;
     color: var(--hitam);
+  }
+  /* about cards */
+  .about-cards .card img {
+    width: 200px;
+  }
+  /* testimoni */
+  .testi .testi-cards .card {
+    width: 200px;
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4px;
+    flex-grow: 1;
+    /* Tampilan default (Desktop: 4 item sejajar dalam 1 baris) */
+    flex: 0 0 calc(52% - 20px);
+  }
+  .testi-cards .card .card-gambar span {
+    font-size: 10px;
+  }
+  .testi-cards .card .card-gambar span i {
+    font-size: 10px;
+  }
+  .testi-cards .card .card-comment p {
+    font-size: 10px;
+  }
+  /* footer */
+  footer .bagian1 {
+    /* flex-direction: column; */
+    padding: 20px 2%;
+    flex-grow: 1;
+    flex-direction: column;
+  }
+  .bag4 {
+    height: 130px;
   }
 }
